@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accessibility Kit Demo</title>
+  </head>
+  <body>
+    <header>
+      <h1>Accessibility Kit Demo</h1>
+      <p>Open DevTools Console to see the audit output.</p>
+    </header>
+
+    <main id="main">
+      <section>
+        <h2>Intentional issues (for audit)</h2>
+
+        <h3>Image missing alt</h3>
+        <img src="https://via.placeholder.com/150" />
+
+        <h3>Input missing label</h3>
+        <input type="text" placeholder="No label" />
+
+        <h3>Button missing label</h3>
+        <button id="icon-only"></button>
+      </section>
+
+      <section>
+        <h2>Controls test</h2>
+        <p>Use Tab to verify focus outlines and the skip link.</p>
+        <a href="#">Example link</a>
+      </section>
+    </main>
+
+    <script src="../dist/accessibility.min.js"></script>
+  </body>
+</html>

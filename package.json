@@ -1,0 +1,27 @@
+{
+  "name": "accessibility-kit",
+  "version": "0.1.0",
+  "description": "Lightweight plug-and-play JavaScript accessibility plugin (baseline WCAG A-aligned enhancements + console audit).",
+  "type": "module",
+  "main": "./dist/accessibility.min.js",
+  "module": "./src/index.js",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "default": "./dist/accessibility.min.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node ./build/build.js",
+    "dev": "node ./build/build.js --watch",
+    "clean": "node ./build/clean.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.9"
+  }
+}
